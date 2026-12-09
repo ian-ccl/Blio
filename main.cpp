@@ -9,7 +9,7 @@
 #include <span>
 #include <filesystem>
 
-static const char* version = "0.4.0";
+static const char* version = "1.0.0";
 
 namespace fs = std::filesystem;
 
@@ -67,7 +67,7 @@ int main(int argc, char** argv) {
         }
         if (!flags_done && argument == "--dry-run") { dry_run = true; continue; }
         if (!flags_done && argument == "--verbose") { verbose = true; continue; }
-        if (!flags_done && argument == "--print-version" || argument == "--version") {
+        if (!flags_done && (argument == "--print-version" || argument == "--version")) {
             std::print("blio {}\n", version);
             return 0;
         }
